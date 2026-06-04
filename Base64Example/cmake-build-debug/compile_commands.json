@@ -1,0 +1,14 @@
+[
+{
+  "directory": "D:/Dev/Projects/CppProjects/Base64Example/cmake-build-debug",
+  "command": "C:\\Users\\lucns\\AppData\\Local\\Programs\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Base64Example.dir\\main.cpp.obj -c D:\\Dev\\Projects\\CppProjects\\Base64Example\\main.cpp",
+  "file": "D:/Dev/Projects/CppProjects/Base64Example/main.cpp",
+  "output": "D:/Dev/Projects/CppProjects/Base64Example/cmake-build-debug/CMakeFiles/Base64Example.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/Dev/Projects/CppProjects/Base64Example/cmake-build-debug",
+  "command": "C:\\Users\\lucns\\AppData\\Local\\Programs\\CLION2~1.1\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\Base64Example.dir\\base64.cpp.obj -c D:\\Dev\\Projects\\CppProjects\\Base64Example\\base64.cpp",
+  "file": "D:/Dev/Projects/CppProjects/Base64Example/base64.cpp",
+  "output": "D:/Dev/Projects/CppProjects/Base64Example/cmake-build-debug/CMakeFiles/Base64Example.dir/base64.cpp.obj"
+}
+]
